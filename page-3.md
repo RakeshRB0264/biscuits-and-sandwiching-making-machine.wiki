@@ -14,7 +14,9 @@
 * Chopping boards.
 * Plastic gloves.
 * Plates and platters 
-How to Start a Small Scale Biscuit Manufacturing Business
+
+
+![img](https://www.biscuitpeople.com/media/cache/resolve/platform_md/81044323329bb5aab574bb58a8e842ce5adb87d2.png)
 
 If you love baking and have a keen interest in the food processing sector, then it is one of the best businesses for you. Also, it is a financially lucrative venture. Basically, biscuit manufacturing comes under the conventional bakery industry.
  
